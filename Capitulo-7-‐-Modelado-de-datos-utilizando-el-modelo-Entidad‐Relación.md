@@ -17,4 +17,4 @@ Steps of the Database design process:
 5. Now we start implementing the database itself. Logical design or data model mapping: the conceptual schema is transformed from the high-level data model into the implementation data model.
 6. Last step is the physical design phase, storage structures, file organizations, indexes, access paths and physical design paraneters.
 
-7.3 Entity Types, entity sets, attributes and keys.
+## 7.3 Entity Types, entity sets, attributes and keys.
