@@ -18,3 +18,10 @@ Steps of the Database design process:
 6. Last step is the physical design phase, storage structures, file organizations, indexes, access paths and physical design paraneters.
 
 ## 7.3 Entity Types, entity sets, attributes and keys.
+An Entity could represent a physical object or a concept.
+Each entity has a particular set of attributes.
+* Composite versus Simple (atomic) attributes: Composite attributes are a set of simple attributes. Composite attributes are better in cases were the users may refer to some data as a set on a regular basis, but maybe sometimes it is useful to be able to access some of the simple attributes to modify them or just to use them in a different query.
+* Single-valued versus multivalued attributes
+* Stored versus derived attributes
+* Null values: At the beginning Null meant "not applicable" now it is mainly used when the value of a certain attribute is "unknown". It can be known that a value is required, but we don´t know the value right now; example: height. I could also be a case that we don't know if there's actually a valid value for that attribute; example: phone number.
+* Complex attributes: In general multivalued and composite attributes are can be nested arbitrairly. In order to represent arbitrary nesting, parentheses () are used to group components of a composite attribute, the components are separated by commas. Also braces {} are used to display multivalued attributes.
