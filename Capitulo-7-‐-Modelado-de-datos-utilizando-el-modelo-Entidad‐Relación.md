@@ -55,9 +55,9 @@ These values represent the data from the current state of the miniworld.
 ### Multivalued composite attributes
 ![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/e4d5961d-80a0-42e8-8d6e-c68167352c94)
 
-### Relationship types, relationship sets, roles and structural constraints
+## Relationship types, relationship sets, roles and structural constraints
 
-## 7.4.1 Relationshio Types, sets and instances
+### 7.4.1 Relationship Types, sets and instances
 Relationship type: just an identifier. **R** for exapmple.
 Relationship set: An specific association (R, for example) that exists between n entity types
 
