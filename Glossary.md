@@ -1,0 +1,1 @@
+Weak entity: Entity type with no key values
