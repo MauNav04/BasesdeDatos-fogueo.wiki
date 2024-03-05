@@ -39,3 +39,14 @@ Each entity has a particular set of attributes.
 * Key attributes of an entity type: An entity type has one or more attributes whose values are distinct for each individual entity in the entity set.
 There can be simple attributes used as key attributes but there are cases were we can generate a key out of other attributes of an entity. In these cases, we use the representation of a composite attribute, but the composite has to be minimal, that is, it only contains the component attributes that are necessary for the key to be created, superfluous attributes must not be included in a key.Key attributes are underlined inside the oval.
 An entity type with no key is called a weak entity type.
+
+Value sets of an attribute: Is the domain of each attribute. Not tipically specified in ER diagrams. Commonly are basic data types (int, str, bool, float) also including date, time and other types specific for databases.
+
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/db4a54f6-59df-4909-a16a-4d26c41b7322)
+
+* For single-valued attributes A(e) is restricted to being a singleton.
+
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/935376a9-81ca-49fb-8cdb-45d77162d554)
+
+¿What is a cartesian product?
+
