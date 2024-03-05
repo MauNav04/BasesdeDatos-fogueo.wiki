@@ -85,9 +85,22 @@ and a project j—whenever s supplies part p to project j._
 If we use the example of the WORKS_FOR relationship:
 ![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/5ee35625-1fb5-4539-bc77-38eba15bc1f9)
 
-One can think of an attributecalled Department of the EMPLOYEE entity type, where the value of Department for each EMPLOYEE entity is (a reference to) the DEPARTMENT entity for which that employee works. Hence, **the value set for this Department attribute is the set of all DEPARTMENT entities, which is the DEPARTMENT entity set.** 
+One can think of an attribute called Department of the EMPLOYEE entity type, where the value of Department for each EMPLOYEE entity is (a reference to) the DEPARTMENT entity for which that employee works. Hence, **the value set for this Department attribute is the set of all DEPARTMENT entities, which is the DEPARTMENT entity set.** 
+
+Some ways to describe relationships:
+* relationships as attributes: class of data models called **functional data models**.
+* Object databases: reference attributes (Inverses)
+* Relational databases: foreign keys are a type of reference attribute.
 
  
+### Role Names and Recursive relationships
+Role name: role that each entity type plays in each relationship instance.
+When various entities participate in a relationship more than once, role names become essential.<br>
+Recursive relationships: when an entity is related to another entity that is part of the same entity set.
+
+## ER Diagram notation
+
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/8a538d86-9c29-42ef-885a-015967f6d418)
 
 
 ### Steps for creating an ER model
