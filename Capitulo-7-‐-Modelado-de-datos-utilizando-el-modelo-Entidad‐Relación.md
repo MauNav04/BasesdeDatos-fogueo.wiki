@@ -34,6 +34,8 @@ Each entity has a particular set of attributes.
 
 ![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/8c1adda4-6067-4bb4-948a-f71605913571)
 
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/ab4cd80d-a846-4295-b69d-fd251ee50246)
+
 * Key attributes of an entity type: An entity type has one or more attributes whose values are distinct for each individual entity in the entity set.
 There can be simple attributes used as key attributes but there are cases were we can generate a key out of other attributes of an entity. In these cases, we use the representation of a composite attribute, but the composite has to be minimal, that is, it only contains the component attributes that are necessary for the key to be created, superfluous attributes must not be included in a key.Key attributes are underlined inside the oval.
 An entity type with no key is called a weak entity type.
