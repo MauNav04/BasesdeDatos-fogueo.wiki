@@ -40,7 +40,7 @@ Each entity has a particular set of attributes.
 There can be simple attributes used as key attributes but there are cases were we can generate a key out of other attributes of an entity. In these cases, we use the representation of a composite attribute, but the composite has to be minimal, that is, it only contains the component attributes that are necessary for the key to be created, superfluous attributes must not be included in a key.Key attributes are underlined inside the oval.
 An entity type with no key is called a weak entity type.
 
-Value sets of an attribute: Is the domain of each attribute. Not tipically specified in ER diagrams. Commonly are basic data types (int, str, bool, float) also including date, time and other types specific for databases.
+### Value sets of an attribute: Is the domain of each attribute. Not tipically specified in ER diagrams. Commonly are basic data types (int, str, bool, float) also including date, time and other types specific for databases.
 
 ![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/db4a54f6-59df-4909-a16a-4d26c41b7322)
 
@@ -50,3 +50,48 @@ Value sets of an attribute: Is the domain of each attribute. Not tipically speci
 
 ¿What is a cartesian product?
 
+These values represent the data from the current state of the miniworld.
+
+### Multivalued composite attributes
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/e4d5961d-80a0-42e8-8d6e-c68167352c94)
+
+### Relationship types, relationship sets, roles and structural constraints
+
+## 7.4.1 Relationshio Types, sets and instances
+Relationship type: just an identifier. **R** for exapmple.
+Relationship set: An specific association (R, for example) that exists between n entity types
+
+Both concepts are usually refered by the same name. A certain relationship type and its corresponding set will be reffered to with the same name. For example R represents its own type and set of relationships. 
+
+An entity set relates to an other set with relationship sets.
+A relationship set **can also be defined** as the **cathesian product** of the entity sets that it associates.
+
+_Each such relationship instance r_i represents the fat that the entities participating are related in some way in the corresponding miniworld situation._
+
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/f63e341d-fcda-462b-9b84-47bf1aa7ab3a)
+
+
+### Relationship Degree, Role names and recursive relationships
+
+* Degree of a relationship type: Number of participating entity types. (deg2: binary, deg3: ternary)
+
+_An example of a ternary relationship is SUPPLY, shown in Figure 7.10,
+where each relationship instance ri associates three entities—a supplier s, a part p,
+and a project j—whenever s supplies part p to project j._
+
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/7145d511-75fa-49f8-8df8-08951301ff01)
+
+### Relationships as attributes
+If we use the example of the WORKS_FOR relationship:
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/5ee35625-1fb5-4539-bc77-38eba15bc1f9)
+
+One can think of an attributecalled Department of the EMPLOYEE entity type, where the value of Department for each EMPLOYEE entity is (a reference to) the DEPARTMENT entity for which that employee works. Hence, **the value set for this Department attribute is the set of all DEPARTMENT entities, which is the DEPARTMENT entity set.** 
+
+ 
+
+
+### Steps for creating an ER model
+
+1. Basic diagrams for each entity
+2. Identiify key and composite attributes
+3. Define relationships between entities. Composite attributes might lead special relationships.
