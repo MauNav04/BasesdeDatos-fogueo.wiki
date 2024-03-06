@@ -152,3 +152,4 @@ A weak entity type may have more than one identifying entity type and an identif
 1. Basic diagrams for each entity
 2. Identiify key and composite attributes
 3. Define relationships between entities. Composite attributes might lead special relationships.
+4. Any kind of redundancy should be avoided when it comes to designing the schema. If redundancy is required at a storage level, it can be itroduced later on.
