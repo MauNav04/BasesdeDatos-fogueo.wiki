@@ -55,7 +55,7 @@ These values represent the data from the current state of the miniworld.
 ### Multivalued composite attributes
 ![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/e4d5961d-80a0-42e8-8d6e-c68167352c94)
 
-## Relationship types, relationship sets, roles and structural constraints
+## 7.4 Relationship types, relationship sets, roles and structural constraints
 
 ### 7.4.1 Relationship Types, sets and instances
 Relationship type: just an identifier. **R** for exapmple.
@@ -71,7 +71,7 @@ _Each such relationship instance r_i represents the fat that the entities partic
 ![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/f63e341d-fcda-462b-9b84-47bf1aa7ab3a)
 
 
-### Relationship Degree, Role names and recursive relationships
+### 7.4.2 Relationship Degree, Role names and recursive relationships
 
 * Degree of a relationship type: Number of participating entity types. (deg2: binary, deg3: ternary)
 
@@ -98,12 +98,32 @@ Role name: role that each entity type plays in each relationship instance.
 When various entities participate in a relationship more than once, role names become essential.<br>
 Recursive relationships: when an entity is related to another entity that is part of the same entity set.
 
+### 7.4.3 Constraints on Binary Relationship Types
+### Cardinality Ratios for Binary Relationships
+The cardinality ratio for binary relationship specifies the _maximum_ number of relationship instances that an entity can participate in.<br>
+Ratios are easily deducted by comparing 1 instance of group A vs many on group B and viceversa.
+
+**Regular notation**<br>
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/b50b01c5-14de-4b66-8a00-99c6e26caa96)
+
+**Alternative notation (specify maximum and minimun)**<br>
+![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/7ed27bab-c8cd-4594-9c9b-2a93ac8b3ff6)
+
+### Participation constraints and existence dependencies
+**Participation constraint (minimum cardinality constr.):** specifies whether the existence of an entity depends on its being related to another entity, this is done via the relationship type.<br>
+There are two types of _participation constraints._
+* Total participaion (existence dependency): When every entity in a set must have a relation entity association. Is is represented with a **double line** in the regular notation of the ER schema. For example, _every_ employee must be related to a department through a WORKS_FOR relationship.
+* Partial participation: Only _part of one set_ is related to another one. For example, part of the set of employee entities are related to some department entity via MANAGES, but not necessarily all. <br>
+
+Cardinality ratio an Participation constraints are also reffered to as **Structural Constraints** of a relationship type. <br>
+
+If the alternative notation is used, no double line is required.
+
 ## ER Diagram notation
 
 ![image](https://github.com/MauNav04/BasesdeDatos-fogueo/assets/50973343/8a538d86-9c29-42ef-885a-015967f6d418)
 
-
-### Steps for creating an ER model
+## Steps for creating an ER model
 
 1. Basic diagrams for each entity
 2. Identiify key and composite attributes
