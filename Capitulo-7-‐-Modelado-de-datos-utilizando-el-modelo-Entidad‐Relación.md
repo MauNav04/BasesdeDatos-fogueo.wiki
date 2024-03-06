@@ -91,7 +91,6 @@ Some ways to describe relationships:
 * relationships as attributes: class of data models called **functional data models**.
 * Object databases: reference attributes (Inverses)
 * Relational databases: foreign keys are a type of reference attribute.
-
  
 ### Role Names and Recursive relationships
 Role name: role that each entity type plays in each relationship instance.
@@ -118,6 +117,31 @@ There are two types of _participation constraints._
 Cardinality ratio an Participation constraints are also reffered to as **Structural Constraints** of a relationship type. <br>
 
 If the alternative notation is used, no double line is required.
+
+### 7.4.4 Attributes of Relationship types
+Basically relationship types can have attributes just as the entity types but wether a n specific relationship set might have attributes or not depends on the cardinality ratio of the relationship and also on the schema designer.
+
+The characteristics are as follows:
+* 1:1 Cardinality Ratio: in these cases thre might be some attributes that can be placed on any entity of the relationship and the value will be the same. Here the designer can decide between adding the attribute to one of the entites or to the relationship itself.
+
+* 1:N Cardinality Ratio: This case is the same as the previous one, but the difference is that any value on the relationship can **only be migrated** to the N-side of the relationship. This because each entity in the N-side will be related to only 1 entity on the other side.
+
+* M:N Cardinality Ratio: Relationship attributes appear if an attribute can be determined by the _combination of participating entities_ in a relationship instance, not by any single entity.
+
+## 7.5 Weak entity types
+An entity type that has no key attribute is called a **weak entity type**. These are identified by being related to specific entities from another entity type in combination with one of their attribute values. The other entity type is called **identifying** or **owner entity type**. The relationship between an owner entity and a weak entity is called the **identifying relationship**.
+A weak entity type _always_ has a participation constraint with respect to its identifying relationship. Not every existence dependency results in a weak entity type. <br>
+
+A weak entity type normally has a **partial key** which is the attribute used to identify weak entities that are related to the same owner entity. The partial key is identified in ER diagrams with a dashed underline. In the worst case, a composite attribute of **all the weak entity's attributes** will be the partial key.<br>
+
+In the ER diagram, a weak entity type can be identified by surrounding their boxes and diamonds in double lines.<br>
+
+Sometimes weak entity types can be represented as a complex(composite, multivalued) attribute. If the weak entity has too many attributes or if the weak entity **paticipates independently** in relatinship types other than its identifying relationship type, the it should not be modeled as a complex attribute.<br>
+
+Any number of levels of a weak entity type can be defined; an owner entity type may be itself a weak entity type.<br>
+
+A weak entity type may have more than one identifying entity type and an identifying relationship type of degree higher than two.
+
 
 ## ER Diagram notation
 
