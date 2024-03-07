@@ -142,6 +142,14 @@ Any number of levels of a weak entity type can be defined; an owner entity type 
 
 A weak entity type may have more than one identifying entity type and an identifying relationship type of degree higher than two.
 
+**glossary:**
+
+* identifying - parent entity type - dominant entity type
+* weak - child entity type - subordinate entity type
+* partial key - discriminator
+
+## 7.7 ER Diagrams, naming conventions and Design issues
+
 
 ## ER Diagram notation
 
